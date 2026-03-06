@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio UX/UI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Mon Portfolio</h1>
+    <nav>
+      <a href="#hero">Accueil</a>
+      <a href="#portfolio">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Designer UX/UI</h2>
+    <p>Bienvenue sur mon portfolio créatif.</p>
+  </section>
+
+  <section id="portfolio">
+    <h2>Mes Projets</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="images/ux1.png" alt="Projet UX 1">
+        <p>Projet UX 1</p>
+      </div>
+      <div class="card">
+        <img src="images/ux2.png" alt="Projet UX 2">
+        <p>Projet UX 2</p>
+      </div>
+      <div class="card">
+        <img src="images/ui1.png" alt="Projet UI 1">
+        <p>Projet UI 1</p>
+      </div>
+      <div class="card">
+        <img src="images/ui2.png" alt="Projet UI 2">
+        <p>Projet UI 2</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" id="nom" placeholder="Votre nom">
+      <input type="email" id="email" placeholder="Votre email">
+      <textarea id="message" placeholder="Votre message"></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
